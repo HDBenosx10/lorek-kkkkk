@@ -1,348 +1,110 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <meta
-      name="description"
-      content="Portfólio de Leonardo Lagoa: campanhas de tráfego pago, análise de resultados e projetos de CRM e automação."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <title>Leonardo Lagoa: tráfego pago e CRM na prática</title>
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:wght@500;600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="main.js" defer></script>
-    <script
-      id="hubspot-embed"
-      src="https://js.hsforms.net/forms/embed/51906766.js"
-      defer
-    ></script>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="description" content="Portfólio de Leonardo Tabosa Lagoa: estudante de Marketing focado em CRM, automação e dados, com HubSpot, RD Station, n8n, GA4, SQL e BigQuery. Inglês fluente." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<title>Leonardo Tabosa Lagoa: CRM, automação e dados</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<script src="main.js" defer></script>
+<script id="hubspot-embed" src="https://js.hsforms.net/forms/embed/51906766.js" defer></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JJF9WE2D7Q"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-JJF9WE2D7Q");</script>
+<style>
+.pipeline{background:#fff;border:1px solid var(--line);border-radius:8px;padding:clamp(20px,4vw,36px)}
+.pipeline h3{font-size:clamp(24px,4vw,36px);color:var(--head);margin:4px 0 12px}
+.arch{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:20px 0}
+.arch b{background:var(--rose);color:var(--head);border-radius:8px;padding:8px 12px;font-weight:500}
+.arch span{color:#b08d57}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:22px}
+.cols h4{margin:0 0 6px;color:var(--head);font-size:17px}
+.cols p{margin:0;color:var(--muted)}
+.status{margin-top:22px;background:var(--rose);border-radius:8px;padding:16px 18px;color:var(--head)}
+.eyebrow{color:#6b1f36;font-size:13px;margin:0}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+</style>
+</head>
+<body id="inicio">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="wrap">
+<a class="brand" href="#inicio">Leonardo Tabosa Lagoa</a>
+<span id="clock">Rio de Janeiro</span>
+<nav aria-label="Navegação principal"><a href="#case">Case</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+</div></header>
+<main id="conteudo" tabindex="-1">
+<section class="hero"><div class="wrap">
+<p class="eyebrow">Estágio em CRM, automação e dados · Rio, remoto Brasil e remoto internacional</p>
+<h1 class="serif">CRM, automação<br />e dados na prática</h1>
+<p class="lead">Estudante de Marketing no Rio de Janeiro, com experiência em tráfego pago e projetos próprios de CRM e pipeline de dados. Inglês fluente.</p>
+<div class="hero-actions"><a class="btn p" href="#case">Ver o case</a><a class="btn s" href="#contato">Testar a automação</a></div>
+</div></section>
 
-    <!-- Google tag (gtag.js) -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-JJF9WE2D7Q"
-    ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
+<section id="case"><div class="wrap">
+<div class="sh"><h2 class="serif">Case</h2><span class="n">01</span></div>
+<article class="pipeline">
+<p class="eyebrow">Dados e automação de marketing</p>
+<h3 class="serif">Pipeline de dados de campanhas</h3>
+<p>Eu consolidava métricas de Google Ads manualmente e queria uma base diária, padronizada e auditável para analisar performance sem depender de planilhas soltas. Construí um pipeline de ponta a ponta com ferramentas gratuitas, documentando arquitetura, limites e próximos passos.</p>
+<div class="arch" aria-label="Arquitetura do pipeline"><b>Google Ads</b><span>→</span><b>Google Sheets</b><span>→</span><b>n8n local</b><span>→</span><b>BigQuery</b><span>→</span><b>Looker Studio</b></div>
+<div class="cols">
+<div><h4>O problema</h4><p>Dados de campanha em exportações separadas, consolidação manual e risco de inconsistência na leitura de performance.</p></div>
+<div><h4>A solução</h4><p>Staging bruto no Sheets, transformação em JavaScript no n8n, carga diária no BigQuery em <strong>raw_ads.google_ads_daily</strong> e visualização no Looker Studio em reais.</p></div>
+<div><h4>Desafios</h4><p>Padronizar campos em português, manter custo zero no free tier e lidar com o n8n local, que depende do computador ativo para executar.</p></div>
+<div><h4>O que aprendi</h4><p>Modelagem simples de dados de marketing, ETL, automação com APIs/webhooks e a importância de documentar schema, regras e limitações.</p></div>
+</div>
+<div class="chips" style="margin-top:22px"><span>Google Ads</span><span>Google Sheets</span><span>n8n</span><span>JavaScript</span><span>BigQuery</span><span>SQL</span><span>Looker Studio</span></div>
+<p class="status"><strong>Status honesto:</strong> pipeline funcional de ponta a ponta; o refinamento visual do dashboard no Looker Studio está em andamento. Não apresento métricas de impacto que ainda não medi.</p>
+</article>
+</div></section>
 
-      gtag("config", "G-JJF9WE2D7Q");
-    </script>
-  </head>
-  <body id="inicio">
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <header>
-      <div class="wrap">
-        <a class="brand" href="#inicio">
-          <svg width="32" height="32" viewBox="0 0 80 80" aria-hidden="true">
-            <rect width="80" height="80" rx="12" fill="#6B1F36" />
-            <path
-              d="M16 18 V58 H36"
-              fill="none"
-              stroke="#FAF7F5"
-              stroke-width="6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            />
-            <path
-              d="M46 18 V58 H68"
-              fill="none"
-              stroke="#FAF7F5"
-              stroke-width="6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            />
-            <path
-              d="M52 50 L58 43 L63 46 L69 31"
-              fill="none"
-              stroke="#B08D57"
-              stroke-width="3.5"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            />
-            <circle cx="69" cy="31" r="3.5" fill="#B08D57" />
-          </svg>
-          Leonardo Lagoa</a
-        >
-        <span id="clock">Rio de Janeiro</span>
-        <nav aria-label="Navegação principal">
-          <a href="#cases">Cases</a><a href="#sobre">Sobre</a
-          ><a href="#contato">Contato</a>
-        </nav>
-      </div>
-    </header>
+<section id="sobre"><div class="wrap">
+<div class="sh"><h2 class="serif">Sobre</h2><span class="n">02</span></div>
+<div class="about">
+<div class="logo"><svg width="55%" viewBox="0 0 80 80" aria-label="Logo LL"><rect width="80" height="80" rx="12" fill="#6B1F36"/><path d="M16 18 V58 H36" fill="none" stroke="#FAF7F5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 18 V58 H68" fill="none" stroke="#FAF7F5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 50 L58 43 L63 46 L69 31" fill="none" stroke="#B08D57" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="69" cy="31" r="3.5" fill="#B08D57"/></svg></div>
+<div>
+<p class="serif">Curso Tecnólogo em Marketing na UniCarioca, com conclusão prevista para dezembro de 2027. Trabalho como auxiliar de tráfego pago freelancer e estou direcionando minha carreira para CRM, automação e dados.</p>
+<p>Busco estágio híbrido ou presencial no Rio, remoto no Brasil ou remoto internacional que aceite candidato baseado no Brasil. Inglês fluente e disponibilidade total.</p>
+</div></div>
+</div></section>
 
-    <main id="conteudo" tabindex="-1">
-      <section class="hero">
-        <div class="wrap">
-          <h1 class="serif">Tráfego pago<br />e CRM na prática</h1>
-          <p class="lead">
-            Estudante de Marketing no Rio de Janeiro. Campanhas reais e um funil
-            que montei do zero.
-          </p>
-          <a class="btn p" href="#cases">Ver cases</a>
-        </div>
-      </section>
+<section><div class="wrap">
+<div class="sh"><h2 class="serif">O que eu faço</h2><span class="n">03</span></div>
+<div class="row"><span class="num">01</span><div><h3 class="serif">CRM e automação</h3><p>Formulários, segmentação, lead scoring, nutrição e e-mail marketing.</p><div class="chips"><span>HubSpot</span><span>RD Station</span><span>n8n</span><span>Webhooks e APIs</span></div></div></div>
+<div class="row"><span class="num">02</span><div><h3 class="serif">Dados e análise</h3><p>Organização de métricas de campanha, consultas e visualização para decisão.</p><div class="chips"><span>GA4</span><span>SQL</span><span>BigQuery</span><span>Looker Studio</span><span>Google Sheets</span></div></div></div>
+<div class="row"><span class="num">03</span><div><h3 class="serif">Mídia de performance</h3><p>Campanhas de pesquisa, acompanhamento de conversões e relatórios.</p><div class="chips"><span>Google Ads</span><span>Meta Ads básico</span><span>Conversões</span></div></div></div>
+</div></section>
 
-      <section id="cases">
-        <div class="wrap">
-          <div class="sh">
-            <h2 class="serif">Cases</h2>
-            <span class="n">03</span>
-          </div>
-          <div class="cards">
-            <article class="card">
-              <div class="vis">
-                <svg
-                  width="104"
-                  height="48"
-                  viewBox="0 0 104 48"
-                  aria-hidden="true"
-                >
-                  <polyline
-                    points="2,40 24,34 46,36 68,22 88,24 100,8"
-                    fill="none"
-                    stroke="#6B1F36"
-                    stroke-width="3"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                  <circle cx="100" cy="8" r="4" fill="#B08D57" /></svg
-                ><span class="big serif">+19%</span
-                ><span class="sm">conversões no período analisado</span>
-              </div>
-              <div class="cb">
-                <p class="tag">Mídia de performance</p>
-                <h3 class="ct">Otimização de campanha de saúde</h3>
-                <p class="rs">Custo por conversão -17%</p>
-                <span class="go pending">Case em breve</span>
-              </div>
-            </article>
-            <article class="card">
-              <div class="vis">
-                <div class="days" aria-hidden="true">
-                  <i class="on"></i><i class="on"></i><i class="on"></i><i></i
-                  ><i></i><i></i><i></i>
-                </div>
-                <span class="sm">Orçamento da semana (ilustração)</span>
-              </div>
-              <div class="cb">
-                <p class="tag">Diagnóstico</p>
-                <h3 class="ct">Orçamento e rastreamento</h3>
-                <p class="rs">Por que o orçamento acabava em poucos dias</p>
-                <span class="go pending">Case em breve</span>
-              </div>
-            </article>
-            <article class="card">
-              <div class="vis">
-                <div class="flow" aria-hidden="true">
-                  <b>Formulário</b><span>›</span><b>CRM</b><span>›</span
-                  ><b>Segmento</b><span>›</span><b>E-mail</b>
-                </div>
-                <span class="sm flow-caption">Fluxo do funil</span>
-              </div>
-              <div class="cb">
-                <p class="tag">CRM e automação</p>
-                <h3 class="ct">O funil deste portfólio</h3>
-                <p class="rs">Formulário, CRM e e-mail automático</p>
-                <span class="go pending">Em construção</span>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
+<section><div class="wrap">
+<div class="sh"><h2 class="serif">Como eu trabalho</h2><span class="n">04</span></div>
+<div class="steps">
+<div class="step"><span class="n">01</span><h3 class="serif">Diagnóstico</h3><p>Entendo o problema com os dados disponíveis.</p></div>
+<div class="step"><span class="n">02</span><h3 class="serif">Hipótese</h3><p>Defino o que testar e por quê.</p></div>
+<div class="step"><span class="n">03</span><h3 class="serif">Execução</h3><p>Construo, documento e registro limites.</p></div>
+<div class="step"><span class="n">04</span><h3 class="serif">Aprendizado</h3><p>Meço antes de afirmar resultado.</p></div>
+</div></div></section>
 
-      <section id="sobre">
-        <div class="wrap">
-          <div class="sh">
-            <h2 class="serif">Sobre</h2>
-            <span class="n">01</span>
-          </div>
-          <div class="about">
-            <div class="logo">
-              <svg width="55%" viewBox="0 0 80 80" aria-label="Logo LL">
-                <rect width="80" height="80" rx="12" fill="#6B1F36" />
-                <path
-                  d="M16 18 V58 H36"
-                  fill="none"
-                  stroke="#FAF7F5"
-                  stroke-width="6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-                <path
-                  d="M46 18 V58 H68"
-                  fill="none"
-                  stroke="#FAF7F5"
-                  stroke-width="6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-                <path
-                  d="M52 50 L58 43 L63 46 L69 31"
-                  fill="none"
-                  stroke="#B08D57"
-                  stroke-width="3.5"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-                <circle cx="69" cy="31" r="3.5" fill="#B08D57" />
-              </svg>
-            </div>
-            <div>
-              <p class="serif">
-                Estudo Marketing e trabalho com campanhas de Google Ads. Também
-                monto, por conta própria, um funil de CRM no HubSpot para
-                praticar.
-              </p>
-              <span class="go pending" aria-disabled="true" title="Em breve"
-                >Currículo (PDF)</span
-              >
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <div class="wrap">
-          <div class="sh">
-            <h2 class="serif">O que eu faço</h2>
-            <span class="n">02</span>
-          </div>
-          <div class="row">
-            <span class="num">01</span>
-            <div>
-              <h3 class="serif">Mídia de performance</h3>
-              <p>Campanhas de pesquisa e análise de resultados.</p>
-              <div class="chips">
-                <span>Google Ads</span><span>Relatórios</span>
-              </div>
-            </div>
-          </div>
-          <div class="row">
-            <span class="num">02</span>
-            <div>
-              <h3 class="serif">CRM e automação</h3>
-              <p>Formulários, segmentação e e-mail automático.</p>
-              <div class="chips">
-                <span>HubSpot</span><span>RD Station</span>
-              </div>
-            </div>
-          </div>
-          <div class="row">
-            <span class="num">03</span>
-            <div>
-              <h3 class="serif">Rastreamento e análise</h3>
-              <p>Conversões, origem dos contatos e leitura de dados.</p>
-              <div class="chips"><span>Conversões</span><span>UTMs</span></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <div class="wrap">
-          <div class="sh">
-            <h2 class="serif">Resultados</h2>
-            <span class="n">03</span>
-          </div>
-          <div class="stats">
-            <div class="stat">
-              <span class="big serif">+19%</span>
-              <p>Conversões</p>
-            </div>
-            <div class="stat">
-              <span class="big serif">-17%</span>
-              <p>Custo por conversão</p>
-            </div>
-          </div>
-          <p class="cap">Campanha de saúde, no período analisado.</p>
-        </div>
-      </section>
-
-      <section>
-        <div class="wrap">
-          <div class="sh">
-            <h2 class="serif">Como eu trabalho</h2>
-            <span class="n">04</span>
-          </div>
-          <div class="steps">
-            <div class="step">
-              <span class="n">01</span>
-              <h3 class="serif">Diagnóstico</h3>
-              <p>Entendo o problema com os dados.</p>
-            </div>
-            <div class="step">
-              <span class="n">02</span>
-              <h3 class="serif">Hipótese</h3>
-              <p>Defino o que testar e por quê.</p>
-            </div>
-            <div class="step">
-              <span class="n">03</span>
-              <h3 class="serif">Execução</h3>
-              <p>Ajusto campanhas e fluxos.</p>
-            </div>
-            <div class="step">
-              <span class="n">04</span>
-              <h3 class="serif">Aprendizado</h3>
-              <p>Registro o que funcionou.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="contato" class="band">
-        <div class="wrap">
-          <h2 class="serif">Fale comigo</h2>
-          <div class="grid">
-            <p>
-              Este formulário é meu case de CRM: ao enviar, você recebe um
-              e-mail automático.
-            </p>
-            <div
-              class="contact-form"
-              role="region"
-              aria-label="Formulário de contato"
-            >
-              <p id="form-status" class="form-status" role="status">
-                Carregando formulário…
-              </p>
-              <div
-                class="hs-form-frame"
-                data-region="na1"
-                data-form-id="c2ff372a-85ba-40e0-8f90-18badde87196"
-                data-portal-id="51906766"
-              ></div>
-              <noscript
-                >Ative o JavaScript no navegador para preencher o formulário de
-                contato.</noscript
-              >
-            </div>
-          </div>
-          <div class="links">
-            <span class="btn s pending" aria-disabled="true" title="Em breve"
-              >LinkedIn</span
-            ><span class="btn s pending" aria-disabled="true" title="Em breve"
-              >E-mail</span
-            ><span class="lk pending" aria-disabled="true" title="Em breve"
-              >Currículo (PDF)</span
-            >
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer><div class="wrap">© Leonardo Lagoa · Rio de Janeiro</div></footer>
-  </body>
+<section id="contato" class="band"><div class="wrap">
+<h2 class="serif">Teste a automação</h2>
+<div class="grid">
+<div>
+<p>Este formulário é uma demonstração ao vivo: ao enviar, seu contato entra no HubSpot e você recebe um e-mail automático. É uma automação simples, funcionando nesta página.</p>
+<p style="margin-top:14px">Também estou no LinkedIn e por e-mail para oportunidades de estágio em CRM, automação e dados.</p>
+</div>
+<div class="contact-form" role="region" aria-label="Formulário de contato">
+<p id="form-status" class="form-status" role="status">Carregando formulário…</p>
+<div class="hs-form-frame" data-region="na1" data-form-id="c2ff372a-85ba-40e0-8f90-18badde87196" data-portal-id="51906766"></div>
+<noscript>Ative o JavaScript no navegador para preencher o formulário de contato.</noscript>
+</div>
+</div>
+<div class="links">
+<a class="btn s" href="https://www.linkedin.com/in/leonardo-lagoa-3b92b4426/">LinkedIn</a>
+<a class="btn s" href="mailto:leonardotabosalagoa@gmail.com">E-mail</a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">© Leonardo Tabosa Lagoa · Rio de Janeiro</div></footer>
+</body>
 </html>
